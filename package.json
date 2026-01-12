@@ -1,0 +1,39 @@
+{
+  "name": "kb-browser-cx",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@clayui/css": "^3.119.1",
+    "@clayui/icon": "^3.111.0",
+    "@clayui/label": "^3.111.0",
+    "@clayui/panel": "^3.119.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "vite": "^6.1.1"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

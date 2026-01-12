@@ -1,0 +1,8 @@
+assemble:
+    - from: build/static
+      into: static
+kb-browser-import-maps-entry:
+    bareSpecifier: kbBrowserCX
+    name: KB Browser CX JS Import Maps Entry
+    type: jsImportMapsEntry
+    url: assets/index-*.js      
